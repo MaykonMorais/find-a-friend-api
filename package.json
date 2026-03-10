@@ -1,9 +1,9 @@
 {
   "type": "module",
   "scripts": {
-    "build": "tsdown -d build",
-    "dev": "tsdown --watch",
+    "dev": "tsx watch src/server.ts",
     "start": "node build/server.mjs",
+    "build": "tsdown -d build",
     "test": "vitest",
     "typecheck": "tsc --noEmit",
     "prepublishOnly": "pnpm run build"
@@ -11,7 +11,11 @@
   "devDependencies": {
     "@types/node": "^25.3.5",
     "tsdown": "^0.21.1",
+    "tsx": "^4.21.0",
     "typescript": "^5.9.3",
     "vitest": "^4.0.18"
+  },
+  "dependencies": {
+    "fastify": "^5.8.2"
   }
 }
